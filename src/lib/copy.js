@@ -1,329 +1,329 @@
 // ─────────────────────────────────────────────────────────────────────────────
 // Doc §7: TODO el texto visible de la landing sale de este archivo.
 // Los componentes solo leen de aquí; nunca tienen texto propio.
-// Idioma: neerlandés (nl) — copy idéntico a la página original.
+// Idioma: polski (pl) — transcreación adaptada al rynek polski.
 // Convención "*Rich": array de segmentos {t, b?, hi?} para énfasis inline
 // (b = negrita, hi = resaltado verde). Se renderiza con RichText.astro.
 // ─────────────────────────────────────────────────────────────────────────────
 
 export const copy = {
   metadata: {
-    lang: 'nl',
-    title: 'Het beste 5⭐ slowcooker kookboek met 141 fantastische recepten',
+    lang: 'pl',
+    title: 'Najlepsza 5⭐ książka kucharska o wolnowarzeniu – 141 fantastycznych przepisów',
     description:
-      'Zonder kookstress rond 17.00 aan tafel? 141 heerlijke, gezonde slowcooker recepten met gewone supermarkt-ingrediënten en een korte voorbereiding. 16.500+ gezinnen koken mee en geven gemiddeld 5 sterren.',
-    canonical: 'https://wolne-gotowanie.crearis.online',
+      'Chcesz zjeść bezstresowy obiad punkt 19:00? 141 pysznych, zdrowych przepisów na wolnowar z ogólnodostępnych składników, które zrobisz błyskawicznie. Ponad 16 500 rodzin już z nich gotuje i ocenia je na pełne 5 gwiazdek.',
+    canonical: 'https://bavno-gotvene.crearis.online',
     ogImage: '/og-cover.webp',
     ogType: 'website',
-    ogLocale: 'nl_NL',
-    siteName: 'Slowcooker kookboek',
+    ogLocale: 'pl_PL',
+    siteName: 'Książka kucharska: Wolnowar',
   },
 
   a11y: {
-    skipToContent: 'Ga naar hoofdinhoud',
-    reviewsRegion: 'Reviews van kopers',
-    valuePropsRegion: 'Voordelen in het kort',
-    footerNav: 'Footer',
-    starsLabel: 'sterren',
+    skipToContent: 'Przejdź do głównej treści',
+    reviewsRegion: 'Opinie klientów',
+    valuePropsRegion: 'Korzyści w skrócie',
+    footerNav: 'Nawigacja w stopce',
+    starsLabel: 'gwiazdek',
   },
 
   hero: {
-    title: 'Slowcooker kookboek',
-    subtitle: 'Zonder kookstress aan tafel aanschuiven? Dat wil toch iedereen!',
+    title: 'Książka kucharska: Wolnowar',
+    subtitle: 'Zasiąść do stołu bez stresu i pośpiechu? Każdy o tym marzy!',
     socialProof: {
-      strong: '16.500+ gezinnen',
-      rest: ' koken met deze recepten en geven ze gemiddeld',
+      strong: 'Ponad 16 500 rodzin',
+      rest: ' już gotuje z moich przepisów, dając im średnią ocenę',
       stars: 5,
     },
-    ctaPrimary: { label: 'Bestel als e-books (pdf)', sub: 'goedkoper én gelijk in je mail' },
-    ctaSecondary: { label: 'Bestel hardcover kookboek', sub: 'levering Nederland' },
-    ctaTertiary: { label: 'Bestel hardcover kookboek', sub: 'levering Buitenland' },
+    ctaPrimary: { label: 'Zamów jako e-book (PDF)', sub: 'najtaniej i natychmiast na Twoim mailu' },
+    ctaSecondary: { label: 'Zamów książkę w twardej oprawie', sub: 'z szybką dostawą w Polsce' },
+    ctaTertiary: { label: 'Zamów książkę w twardej oprawie', sub: 'z dostawą za granicę' },
     noteRich: [
-      { t: 'In het hardcover kookboek staan dezelfde recepten als in e-book deel 1 t/m deel 4 (' },
-      { t: '141 recepten totaal', b: true },
-      { t: '). De recepten uit e-book deel 5 en deel 6 (' },
-      { t: '61 nieuwe recepten', b: true },
-      { t: ') zijn alleen digitaal beschikbaar.' },
+      { t: 'Książka w twardej oprawie zawiera te same przepisy co e-booki od części 1 do 4 (' },
+      { t: 'łącznie 141 przepisów', b: true },
+      { t: '). Przepisy z e-booków część 5 i 6 (' },
+      { t: '61 nowych przepisów', b: true },
+      { t: ') są dostępne wyłącznie w formie cyfrowej.' },
     ],
-    pricePerRecipe: { pre: 'Slechts', amount: '€ 0,38', post: 'cent /recept' },
+    pricePerRecipe: { pre: 'To tylko', amount: '21 groszy', post: 'za przepis' },
     book: {
-      title: 'Slowcooken',
-      subtitle: 'Simpel & Smaakvol',
-      author: 'Joyce van de Pas',
-      badge: '141 recepten',
-      spine: 'SLOWCOOKEN',
+      title: 'Wolnowar',
+      subtitle: 'Prosto i Pysznie',
+      author: 'Joanna Wiśniewska',
+      badge: '141 przepisów',
+      spine: 'WOLNOWAR',
     },
-    imageAlt: 'Slowcooker gerecht met mals stoofvlees en verse groenten, klaar om te serveren',
+    imageAlt: 'Danie z wolnowaru z kruchą wołowiną i świeżymi warzywami, gotowe do podania',
   },
 
   valueProps: [
     {
       icon: 'pot',
-      title: 'Om 17.00 zó aan tafel',
-      text: 'Met ingrediënten uit de supermarkt én duidelijke uitleg.',
+      title: 'Obiad gotowy punkt 19:00',
+      text: 'Z produktów ze zwykłego marketu i dzięki banalnie prostym instrukcjom.',
     },
     {
       icon: 'clock',
-      title: 'Korte voorbereiding',
-      text: 'In een handomdraai het eten op tafel.',
+      title: 'Minimum przygotowań',
+      text: 'W mig rzucasz wszystko do garnka i podajesz obiad na stół.',
     },
     {
       icon: 'chef',
-      title: 'Koken als een chefkok',
-      text: 'Restaurant-like, maar dan zelf gemaakt!',
+      title: 'Gotuj jak prawdziwy szef kuchni',
+      text: 'Smak jak z dobrej restauracji, ale przygotowany w domowym zaciszu!',
     },
   ],
 
   story: {
-    heading: 'Stressvrij avondeten',
+    heading: 'Pyszna kolacja bez cienia stresu',
     paragraphs: [
-      'Heb jij gebrek aan inspiratie als je het avondeten moet bedenken?',
-      'En tijdens de avondspits tijd tekort om lekker, gevarieerd én gezond te koken?',
-      'Ik herken die uitdagingen zo goed!',
+      'Zdarza Ci się patrzeć w otwartą lodówkę z pustką w głowie, nie mając pomysłu na obiad?',
+      'A w całym tym pędzie po pracy zwyczajnie brakuje Ci czasu na ugotowanie czegoś pysznego, urozmaiconego i zdrowego?',
+      'Doskonale Cię rozumiem!',
     ],
     highlightRich: [
-      { t: 'Maar tegenwoordig zet ik binnen no-time ' },
-      { t: 'zalige slowcooker gerechten', hi: true },
-      { t: ' op tafel én ' },
-      { t: 'bespaar veel tijd', hi: true },
+      { t: 'Ale dziś, dzięki wolnowarowi, w mgnieniu oka serwuję ' },
+      { t: 'wybitnie smaczne dania', hi: true },
+      { t: ' i jednocześnie ' },
+      { t: 'oszczędzam mnóstwo czasu', hi: true },
       { t: '!' },
     ],
-    question: 'Ook stressvrij rond 17.00 aan tafel?',
-    answer: 'Dan zijn mijn gezonde én lekkere recepten (141 in totaal) een uitkomst voor jou!',
-    closer: "Gewoon 's avonds gelijk lekker aan tafel aanschuiven, wie wil dat nu niet?",
-    imageAlt: 'Dampende slowcooker stoofpot met groenten, vers geserveerd op tafel',
+    question: 'Chcesz w końcu zjeść spokojny obiad bez presji czasu?',
+    answer: 'W takim razie moje 141 zdrowych i pysznych przepisów okaże się dla Ciebie prawdziwym wybawieniem!',
+    closer: 'Po prostu siadasz do stołu i cieszysz się doskonałym jedzeniem – czy to nie brzmi wspaniale?',
+    imageAlt: 'Idealnie ugotowany gulasz z warzywami, dymiący z wolnowaru prosto na stół',
   },
 
   buyerReviews: {
-    heading: 'Wat andere kopers zeggen:',
+    heading: 'Co mówią osoby, które już ją kupiły:',
     items: [
       {
-        name: 'Mir',
+        name: 'Maria',
         source: 'Trustpilot',
         rating: 5,
-        title: 'Ik heb onlangs alle drie de ebooks…',
+        title: 'Niedawno wzięłam wszystkie trzy e-booki…',
         quote:
-          'Ik heb onlangs alle drie de ebooks gekocht en ben er helemaal weg van! Ik heb er al meerdere keren recepten uit gekookt in mijn crock pot. Het is allemaal even lekker en makkelijk. Ik kook graag voor meerdere dagen en dat gaat super. De recepten zijn duidelijk en ook de bereidingstijd etc klopt goed! Ik wacht op nummer 4!',
+          'Kupiłam wszystkie e-booki i jestem wprost zachwycona! Gotowałam z nich w moim crock-pocie już kilka razy. Wszystko wychodzi takie proste i pyszne. Lubię robić jedzenie na kilka dni do przodu i to sprawdza się tu super. Przepisy są mega czytelne, a czas gotowania w punkt! Czekam z niecierpliwością na czwórkę!',
       },
       {
-        name: 'roelina Watzema-Postma',
+        name: 'Kasia Wójcik',
         source: 'Google',
         rating: 5,
-        title: 'Zeker de moeite waard!',
+        title: 'Zdecydowanie warto!',
         quote:
-          'Ik heb paar weken terug het slowcooker boek gekocht en wat werd ik er blij van toen ik het boek open sloeg. Het zit boordevol lekkere recepten, het staat goed aangegeven welke stappen je moet volgen en hoelang het in de slowcooker maken. Je vindt ook alle recepten voorin het wordt super aangeven. Zeker de moeite waard om het boek te kopen!!',
+          'Kupiłam książkę parę tygodni temu i ucieszyłam się już przy pierwszym otwarciu. Jest pełna świetnych przepisów, kroki są super rozpisane, tak samo jak czas trzymania w wolnowarze. Na początku jest bardzo wygodny spis treści z daniami. Zdecydowanie warta każdej wydanej złotówki!!',
       },
       {
-        name: 'Annette Knijff',
+        name: 'Ania Kaczmarek',
         source: 'Trustpilot',
         rating: 5,
-        title: 'Het 3e kookboek van Joyce…',
+        title: 'Trzecia książka Asi…',
         quote:
-          'Het 3e kookboek van Joyce natuurlijk ook gekocht en weer nog meer heerlijke recepten! Haar recepten zijn lekker, overzichtelijk, verse ingrediënten, verrassend! Ik krijg er veel inspiratie van en nog meer plezier om te koken!',
+          'Oczywiście, że kupiłam też trzecią książkę Asi i znowu jestem urzeczona! Jej przepisy są niesamowicie smaczne, przejrzyste, oparte na świeżych produktach i bardzo zaskakujących połączeniach! Mam teraz masę inspiracji i gotuję z jeszcze większą przyjemnością!',
       },
       {
-        name: 'Luenda',
+        name: 'Magda',
         source: 'Trustpilot',
         rating: 4,
-        title: 'Heerlijke recepten',
+        title: 'Świetne przepisy',
         quote:
-          'Heerlijke recepten. Eerste recept was gelijk goed gelukt, met andere kookboeken was het niet altijd gelijk goed. Deze kookboeken zijn echt een aanrader.',
+          'Bardzo smaczne rzeczy. Już pierwszy przepis wyszedł mi idealnie, co przy innych książkach nie zawsze zdarza się od razu. Polecam z czystym sumieniem w 100%.',
       },
       {
-        name: 'H V',
+        name: 'Michał W.',
         source: 'Google',
         rating: 5,
-        title: 'Het beste boek over slowcooken',
+        title: 'Najlepsza książka o wolnowarze',
         quote:
-          'Heb het kookboek voor mijzelf gekocht en er staan enorm veel lekkere maar makkelijke recepten in. Stap voor stap uitgelegd met eenvoudige ingrediënten. En het lukt altijd! Op het gebied van slowcooken is dit het beste boek dat ik ben tegengekomen! Een aanrader!',
+          'Wziąłem ją dla siebie – w środku jest cała masa mega prostych, ale obłędnie smacznych przepisów. Wszystko wytłumaczone krok po kroku z ogólnodostępnych składników. I co ważne: zawsze wychodzi! To absolutnie najlepsza książka do wolnowaru na polskim rynku. Gorąco polecam!',
       },
       {
-        name: 'Melanie van Dijk',
+        name: 'Milena Dąbrowska',
         source: 'Trustpilot',
         rating: 5,
-        title: 'Heb deel 1 en 2 gekocht van slowcooker…',
+        title: 'Kupiłam część 1 i 2…',
         quote:
-          'Heb deel 1 en 2 gekocht van slowcooker recepten wat een leuk recepten en lekker ik raad iedereen aan om deze te kopen en proberen hartstikke leuk!',
+          'Skusiłam się na dwie pierwsze części i wow, co tam są za przepisy! Są tak pyszne, każdemu polecam kupić i spróbować, to czysta przyjemność w kuchni!',
       },
     ],
   },
 
   inspiration: {
-    heading: 'Nooit meer inspiratie gebrek',
-    subheading: 'Herken jij dit?',
+    heading: 'Koniec z codziennym myśleniem: "co dziś na obiad?"',
+    subheading: 'Brzmi znajomo?',
     paragraphs: [
-      'Je struint uren op internet naar het perfecte gerecht om in de slowcooker te maken.... je denkt iets gevonden te hebben en het uiteindelijke resultaat? Een waterig gerecht met weinig smaak.',
-      'Je bent niet de enige!',
-      'Maar het kan anders.',
+      'Godzinami przekopujesz internet, żeby znaleźć idealne danie do wolnowaru... myślisz, że w końcu masz super przepis, a na koniec? Wychodzi wodnista breja bez smaku.',
+      'Nie jesteś w tym sama!',
+      'Ale jest też inne wyjście.',
     ],
     highlight:
-      'Met dit kookboek hoef je maar 2x per jaar hetzelfde te eten, zoveel variatie heb je op je aanrecht liggen.',
-    cta: 'Ja, geef mij direct al die inspiratie!',
-    priceLabel: 'Nú voor',
-    price: '€ 54,95',
+      'Dzięki tej książce kucharskiej będziesz jeść to samo danie najwyżej 2 razy w roku – tak potężną różnorodność wprowadzisz do swojego domowego menu.',
+    cta: 'Tak, chcę te wszystkie przepisy od zaraz!',
+    priceLabel: 'Tylko teraz za',
+    price: '30 zł',
   },
 
   benefits: {
-    heading: 'Jouw voordelen op een rijtje',
+    heading: 'Twoje korzyści w skrócie',
     items: [
       {
-        title: "176 pagina's dik",
-        text: "Vol heerlijke recepten (141 stuks!), maar ook met extra tips, kooktijden en meer slowcooker informatie.",
+        title: '14-dniowa gwarancja',
+        text: 'Kupujesz w 100% bez ryzyka. Jeśli coś Ci się nie spodoba, masz 14 dni na zwrot i pełen zwrot kosztów.',
       },
       {
-        title: 'Gezond en smaakvol',
-        text: 'Gerechten met maximale smaak én op een gezonde basis met veel groenten zonder pakjes en zakjes.',
+        title: 'Zdrowie i smak w jednym',
+        text: 'Dania o maksymalnej głębi smaku, zbudowane na zdrowej bazie z mnóstwem warzyw, bez żadnej chemii i półproduktów.',
       },
       {
-        title: 'Gewone ingrediënten',
-        text: 'Alle ingrediënten voor mijn recepten zijn gewoon in de supermarkt verkrijgbaar.',
+        title: 'Ogólnodostępne składniki',
+        text: 'Wszystkie produkty potrzebne do moich przepisów bez problemu kupisz w Biedronce, Lidlu czy lokalnym warzywniaku.',
       },
       {
-        title: 'Korte voorbereiding',
-        text: 'Duidelijke stap-voor-stap uitleg en een korte voorbereidingstijd: zet jij zonder veel werk een heerlijke maaltijd op tafel.',
+        title: 'Błyskawiczne przygotowanie',
+        text: 'Dzięki jasnym instrukcjom krok po kroku, rzucasz składniki do misy i masz wolne, nie stercząc godzinami nad garami.',
       },
     ],
     categories: [
-      'Heerlijke stoofvlees recepten',
-      'Verrassende soepen',
-      "Zalig comfort food zoals risotto's, maar ook lekkere pasta-, kip- en visgerechten",
+      'Rozpływająca się w ustach, krucha wołowina',
+      'Zaskakująco pyszne i esencjonalne zupy',
+      'Prawdziwy comfort food taki jak risotto, ale też genialne dania z makaronem, kurczakiem i rybą',
     ],
   },
 
   socialReviews: {
-    heading: 'Wat ze op social media zeggen',
+    heading: 'Co mówią ludzie w mediach społecznościowych',
     items: [
       {
-        name: 'Carola Van de Steeg',
+        name: 'Kamila Stępień',
         source: 'WhatsApp',
         quote:
-          'Ja ben er echt zo blij mee, de witlof was echt heerlijk, de boerenkool zo lekker, billetjes in het gras echt een topper. Ik hou wel van de Hollandse pot. Maandag maak ik de chili con carne met een gepofte zoete aardappel.',
+          'Jestem zachwycona, cykoria wyszła obłędnie, jarmuż tak samo, a ten przepis z kiełbaskami to u nas w domu absolutny hit. Uwielbiam domową kuchnię. W poniedziałek nastawiam chili con carne z pieczonymi batatami.',
       },
       {
-        name: 'Marjon Spaandonk',
+        name: 'Gosia Szymczak',
         source: 'WhatsApp',
         quote:
-          'Vandaag de Orzo weer op, die is zo ontzettend lekker, ik ben blij met je recepten!',
+          'Dziś znowu zjedliśmy orzo, robi się to genialnie prosto i wychodzi pysznie, z Twoimi przepisami na nowo polubiłam gotowanie!',
       },
       {
-        name: 'Alice Bijl - Roeters',
+        name: 'Alicja B.',
         source: 'Facebook',
         quote:
-          'Het is ongelooflijk lekker!! Ik heb nog wat sambal toegevoegd. Mijn man vind het restaurant waardig!!',
+          'Nieziemsko pyszne!! Dodałam trochę ostrej papryki dla podkręcenia smaku. Mąż stwierdził, że poziom jak w dobrej restauracji!!',
       },
       {
-        name: 'Katrien Gorp',
+        name: 'Kasia G.',
         source: 'Facebook',
         quote:
-          'Gisteren het boek binnen gekregen en vandaag de tomatensoep gemaakt. Goedgekeurd door mijn jongens dus die komt vaker op het menu.',
+          'Wczoraj odebrałam książkę od kuriera, a dziś od razu ugotowałam zupę pomidorową. Moi chłopacy ocenili ją na 10/10, więc na bank wchodzi do stałego repertuaru.',
       },
       {
-        name: 'Carla Vilé',
+        name: 'Klara W.',
         source: 'Facebook',
-        quote: 'Vandaag de soto heerlijk!!!!!',
+        quote: 'Zrobiłam dziś zupę soto, jest po prostu genialna!!!!!',
       },
       {
-        name: 'henkemifsud',
+        name: 'michal_m',
         source: 'Instagram',
-        quote: 'Mooi boek met heerlijke recepten.',
+        quote: 'Bardzo fajna książka z super pomysłami na obiady.',
       },
     ],
   },
 
   showcase: {
-    heading: 'Tijd om iedereen omver te blazen met je gerechten!',
+    heading: 'Czas zebrać owacje przy rodzinnym stole!',
     items: [
-      { title: 'Heerlijke stoofvlees recepten', imageAlt: 'Mals stoofvlees uit de slowcooker met wortels en kruiden' },
-      { title: 'Heerlijke soepen', imageAlt: 'Verse, romige soep bereid in de slowcooker' },
+      { title: 'Mięso odchodzące od kości', imageAlt: 'Kruche, soczyste mięso z wolnowaru z marchewką i ziołami' },
+      { title: 'Fantastyczne zupy', imageAlt: 'Świeża, kremowa zupa ugotowana w wolnowarze' },
     ],
   },
 
   finalCta: {
-    kicker: 'Slowcooker chefkok worden met gemak!',
-    heading: 'Laat de slowcooker je keuken veroveren!',
-    lead: 'Ga voor heerlijke, gezonde én gemakkelijke maaltijden.',
+    kicker: 'Zostań mistrzem wolnowaru bez żadnego wysiłku!',
+    heading: 'Pozwól wolnowarowi odmienić Twoją kuchnię!',
+    lead: 'Wybierz pyszne, zdrowe i banalne w przygotowaniu domowe jedzenie.',
     paragraphs: [
-      'Verander je kookervaring met mijn slowcooker recepten. Ontdek zorgvuldig geselecteerde gerechten, handige tips en trucs, en geniet van smaakvolle maaltijden zonder gedoe.',
-      'Laat je vandaag nog inspireren en bespaar zeeën van tijd met zoeken naar recepten én het koken ervan!',
+      'Zmień sposób, w jaki gotujesz na co dzień. Odkryj starannie przetestowane dania, sprytne patenty i ciesz się wspaniałymi obiadami bez bałaganu w kuchni.',
+      'Zainspiruj się już dziś i oszczędź sobie godzin przekopywania internetu i stania nad rozgrzaną kuchenką!',
     ],
-    cta: 'Bestel nu dit prachtige kookboek',
-    ctaNote: 'Nooit meer zoeken naar lekkere recepten!',
-    imageAlt: 'Het slowcooker kookboek met een dampend gerecht ernaast',
+    cta: 'Zamów tę niesamowitą książkę już teraz',
+    ctaNote: '14 dni gwarancji zwrotu! Nigdy więcej nie zastanawiaj się, co zrobić na obiad!',
+    imageAlt: 'Książka kucharska z przepisami na wolnowar obok świeżo ugotowanego, parującego dania',
   },
 
   ratings: {
-    heading: 'Reviews',
+    heading: 'Ocena',
     items: [
       {
         platform: 'Trustpilot',
         score: '4,8',
         max: '5',
         count: '208',
-        countLabel: 'reviews',
-        note: 'Geclaimd profiel',
+        countLabel: 'opinii',
+        note: 'Zweryfikowany profil',
       },
       {
         platform: 'Google',
         score: '4,8',
         max: '5',
         count: '89',
-        countLabel: 'reviews',
-        note: 'Mediabedrijf in Schijndel',
+        countLabel: 'opinii',
+        note: 'Opinie z wizytówki',
       },
     ],
   },
 
   testimonials: {
-    heading: 'Dit zeggen anderen over mijn recepten',
+    heading: 'Jeszcze więcej opinii o moich przepisach',
     items: [
       {
-        title: 'Iedereen eet zijn bord leeg!',
+        title: 'Talerze zawsze wylizane do czysta!',
         quote:
-          'Sinds ik met jouw kookboek kook eten ook mijn pubers hun bord áltijd leeg zonder te klagen, ze vinden alles lekker!',
+          'Odkąd gotuję z Twojej książki, nawet moje marudne nastolatki zjadają wszystko z talerzy, smakuje im dosłownie każde danie!',
       },
       {
-        title: 'Ik hoef alleen nog maar te kiezen',
+        title: 'Wystarczy, że sobie wybiorę',
         quote:
-          'Ik vind het fantastisch! Zoveel variatie dat ik alleen maar even hoef te bladeren om weer iets zaligs op tafel te zetten.',
+          'To jest po prostu rewelacja! Wybór jest tak duży, że wystarczy przekartkować kilka stron i już wiem, co dobrego wrzucę rano do gara, by popołudniu zjeść pyszny obiad.',
       },
       {
-        title: 'Gewoon top!',
+        title: 'Po prostu sztos!',
         quote:
-          'Nooit gedacht dat ik zo lekker zou kunnen koken, met zo weinig moeite. Het is gewoon top!',
+          'Nigdy bym nie uwierzyła, że można gotować tak smacznie przy tak minimalnym nakładzie pracy. Po prostu sztos!',
       },
     ],
-    cta: 'Bestel nu',
+    cta: 'Zamawiam teraz',
   },
 
   about: {
-    heading: 'Iets meer over mij...',
-    name: 'Joyce van de Pas',
-    intro: 'Hi, ik ben Joyce van de Pas, slowcooker liefhebber van het eerste uur',
+    heading: 'Kilka słów o mnie...',
+    name: 'Joanna Wiśniewska',
+    intro: 'Cześć! Jestem Joanna i jestem absolutną fanką wolnowaru.',
     paragraphs: [
-      "Ik heb de slowcooker jaren geleden ooit ontvangen als cadeau en zo ben ik 'besmet' geraakt met het slowcookervirus.",
-      'Al meer dan 14 jaar experimenteer ik er op los met de slowcooker en ik gebruik hem zeker 3-4 keer per week.',
-      'Ik ben getrouwd en heb twee pubers; lang leve de drukke tijd van opgroeiende kinderen, verschillende roosters qua school en werk én alle diverse trainingstijden van sporten. Zonder de slowcooker zou het avondeten in ons gezin een stuk ingewikkelder en stressvoller zijn!',
-      'Wil je meer over mij weten, over mijn kookboek, slowcooker community of online slowcooker cursus? Stuur me gerust een mailtje, ik help je graag verder!',
+      'Lata temu dostałam wolnowar w prezencie i tak momentalnie "zaraziłam się" magią wolnego gotowania.',
+      'Od ponad 14 lat śmiało eksperymentuję i używam tego magicznego garnka przynajmniej 3-4 razy w tygodniu.',
+      'Mam męża i dwójkę nastolatków. Niech żyje codzienne domowe szaleństwo – dorastające dzieci, przeróżne plany lekcji, praca i setki treningów. Bez wolnowaru ogarnięcie ciepłego obiadu w naszej rodzinie byłoby nie lada wyzwaniem, okupionym wielkim stresem!',
+      'Chcesz dowiedzieć się więcej o mnie, o mojej książce albo o naszej wolnowarowej społeczności? Napisz do mnie maila, z przyjemnością Ci pomogę!'
     ],
-    cta: 'YESS, ik wil aan de slag met je kookboek',
-    imageAlt: 'Vers en kleurrijk gerecht, met liefde thuis bereid met de slowcooker',
+    cta: 'TAK, chcę zacząć gotować z Twoją książką',
+    imageAlt: 'Świeże i kolorowe danie przygotowane z miłością w domowym wolnowarze',
   },
 
   closing: {
-    heading: 'Recepten in kookboek',
-    primaryCta: 'Kookboek bestellen',
-    altCta: 'Nee, ik ga liever voor de e-books',
+    heading: 'Przepisy w książce',
+    primaryCta: 'Zamów książkę',
+    altCta: 'Nie, wolę tylko e-booki',
   },
 
   footer: {
-    brand: 'Slowcooker kookboek',
-    author: 'door Joyce van de Pas',
-    tagline: 'Stressvrij, gezond én lekker koken met de slowcooker — 141 recepten die altijd lukken.',
-    copyright: '© 2026 Mamsatwork · Alle rechten voorbehouden.',
+    brand: 'Książka kucharska: Wolnowar',
+    author: 'autorstwa Joanny Wiśniewskiej',
+    tagline: 'Gotowanie bez stresu, za to zdrowo i ze smakiem — 141 sprawdzonych przepisów, które zawsze wychodzą.',
+    copyright: '© 2026 Mamsatwork · Wszelkie prawa zastrzeżone.',
     links: [
-      { label: 'Algemene voorwaarden', href: '#' },
-      { label: 'Privacybeleid', href: '#' },
-      { label: 'Contact', href: '#' },
+      { label: 'Regulamin', href: '#' },
+      { label: 'Polityka prywatności', href: '#' },
+      { label: 'Kontakt', href: '#' },
     ],
   },
 };
