@@ -32,19 +32,10 @@ export const copy = {
     subtitle: 'Zasiąść do stołu bez stresu i pośpiechu? Każdy o tym marzy!',
     socialProof: {
       strong: 'Ponad 16 500 rodzin',
-      rest: ' już gotuje z moich przepisów, dając im średnią ocenę',
+      rest: ' już gotuje z moich przepisów i ocenia je średnio na',
       stars: 5,
     },
     ctaPrimary: { label: 'Zamów jako e-book (PDF)', sub: 'najtaniej i natychmiast na Twoim mailu' },
-    ctaSecondary: { label: 'Zamów książkę w twardej oprawie', sub: 'z szybką dostawą w Polsce' },
-    ctaTertiary: { label: 'Zamów książkę w twardej oprawie', sub: 'z dostawą za granicę' },
-    noteRich: [
-      { t: 'Książka w twardej oprawie zawiera te same przepisy co e-booki od części 1 do 4 (' },
-      { t: 'łącznie 141 przepisów', b: true },
-      { t: '). Przepisy z e-booków część 5 i 6 (' },
-      { t: '61 nowych przepisów', b: true },
-      { t: ') są dostępne wyłącznie w formie cyfrowej.' },
-    ],
     pricePerRecipe: { pre: 'To tylko', amount: '21 groszy', post: 'za przepis' },
     book: {
       title: 'Wolnowar',
@@ -65,7 +56,7 @@ export const copy = {
     {
       icon: 'clock',
       title: 'Minimum przygotowań',
-      text: 'W mig rzucasz wszystko do garnka i podajesz obiad na stół.',
+      text: 'W kilka chwil wrzucasz wszystko do garnka, a potem stawiasz gotowy obiad na stole.',
     },
     {
       icon: 'chef',
@@ -157,7 +148,7 @@ export const copy = {
       'Ale jest też inne wyjście.',
     ],
     highlight:
-      'Dzięki tej książce kucharskiej będziesz jeść to samo danie najwyżej 2 razy w roku – tak potężną różnorodność wprowadzisz do swojego domowego menu.',
+      'Dzięki tej książce kucharskiej to samo danie zjesz najwyżej 2 razy w roku – tak ogromną różnorodność wprowadzisz do domowego menu.',
     cta: 'Tak, chcę te wszystkie przepisy od zaraz!',
     priceLabel: 'Tylko teraz za',
     price: '30 zł',
@@ -172,7 +163,7 @@ export const copy = {
       },
       {
         title: 'Zdrowie i smak w jednym',
-        text: 'Dania o maksymalnej głębi smaku, zbudowane na zdrowej bazie z mnóstwem warzyw, bez żadnej chemii i półproduktów.',
+        text: 'Dania o głębokim, wyrazistym smaku, oparte na zdrowej bazie z mnóstwem warzyw, bez chemii i półproduktów.',
       },
       {
         title: 'Ogólnodostępne składniki',
@@ -180,7 +171,7 @@ export const copy = {
       },
       {
         title: 'Błyskawiczne przygotowanie',
-        text: 'Dzięki jasnym instrukcjom krok po kroku, rzucasz składniki do misy i masz wolne, nie stercząc godzinami nad garami.',
+        text: 'Dzięki jasnym instrukcjom krok po kroku wrzucasz składniki do garnka i masz wolne — koniec ze sterczeniem godzinami nad garami.',
       },
     ],
     categories: [
@@ -188,6 +179,48 @@ export const copy = {
       'Zaskakująco pyszne i esencjonalne zupy',
       'Prawdziwy comfort food taki jak risotto, ale też genialne dania z makaronem, kurczakiem i rybą',
     ],
+  },
+
+  bonuses: {
+    eyebrow: 'Tylko przy dzisiejszym zamówieniu',
+    heading: '5 bonusów, które dorzucam do książki w prezencie',
+    subheading: 'Zamów dziś, a razem z przepisami dostajesz komplet dodatków, dzięki którym gotowanie z wolnowaru staje się jeszcze prostsze.',
+    freeWord: 'ZA DARMO',
+    items: [
+      {
+        tag: 'Bonus 1',
+        title: 'Plan posiłków na 4 tygodnie',
+        text: '28 gotowych kolacji rozpisanych dzień po dniu. Koniec z odwiecznym pytaniem „co dziś na obiad?" — otwierasz plan i po prostu gotujesz.',
+        value: '39 zł',
+      },
+      {
+        tag: 'Bonus 2',
+        title: 'Gotowe listy zakupów',
+        text: 'Do każdego tygodnia dostajesz listę zakupów uporządkowaną według działów w sklepie. Przechodzisz alejkami i o niczym nie zapominasz.',
+        value: '29 zł',
+      },
+      {
+        tag: 'Bonus 3',
+        title: 'Poradnik „Koniec z wodnistą breją bez smaku"',
+        text: 'Tabela czasów gotowania na niskim i wysokim, kilka prostych zasad i sposób, jak przerobić na wolnowar dowolny przepis. Od teraz zawsze wychodzi.',
+        value: '49 zł',
+      },
+      {
+        tag: 'Bonus 4',
+        title: 'Poradnik gotowania na zapas i mrożenia',
+        text: '„Ugotuj raz, jedz przez cały tydzień." Pokazuję krok po kroku, jak przygotować większe porcje i zamrozić je tak, by zawsze mieć pod ręką domowy obiad.',
+        value: '39 zł',
+      },
+      {
+        tag: 'Bonus 5',
+        title: 'Dodatkowa kolekcja: desery z wolnowaru',
+        text: 'Około 25 przepisów na słodkości prosto z wolnowaru — od aksamitnych kremów po ciasta, o których nie miałaś pojęcia, że tak się da.',
+        value: '59 zł',
+      },
+    ],
+    totalLabel: 'Łączna wartość bonusów:',
+    totalValue: '215 zł',
+    freeLine: 'A dziś wszystkie te dodatki dostajesz ZA DARMO razem z książką.',
   },
 
   socialReviews: {
@@ -302,7 +335,7 @@ export const copy = {
     paragraphs: [
       'Lata temu dostałam wolnowar w prezencie i tak momentalnie "zaraziłam się" magią wolnego gotowania.',
       'Od ponad 14 lat śmiało eksperymentuję i używam tego magicznego garnka przynajmniej 3-4 razy w tygodniu.',
-      'Mam męża i dwójkę nastolatków. Niech żyje codzienne domowe szaleństwo – dorastające dzieci, przeróżne plany lekcji, praca i setki treningów. Bez wolnowaru ogarnięcie ciepłego obiadu w naszej rodzinie byłoby nie lada wyzwaniem, okupionym wielkim stresem!',
+      'Mam męża i dwójkę nastolatków. U nas w domu codziennie panuje wesoły chaos – dorastające dzieci, poprzeplatane plany lekcji, praca i setki treningów. Bez wolnowaru ogarnięcie ciepłego obiadu w naszej rodzinie byłoby nie lada wyzwaniem, okupionym sporym stresem!',
       'Chcesz dowiedzieć się więcej o mnie, o mojej książce albo o naszej wolnowarowej społeczności? Napisz do mnie maila, z przyjemnością Ci pomogę!'
     ],
     cta: 'TAK, chcę zacząć gotować z Twoją książką',
